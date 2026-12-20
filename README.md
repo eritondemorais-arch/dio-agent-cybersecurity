@@ -57,6 +57,55 @@ Os resultados apresentados neste projeto não representam uma auditoria completa
 
 ---
 
+Análise de Vulnerabilidades
+Esta skill especializa o DIO Agent como mentor de segurança de aplicações, ajudando estudantes a identificar, compreender, avaliar e corrigir vulnerabilidades em códigos e ambientes próprios ou autorizados.
+
+Objetivos
+Ensinar conceitos de segurança de aplicações.
+Orientar análises de vulnerabilidades.
+Explicar impactos e riscos.
+Recomendar correções seguras.
+Ajudar a verificar as correções implementadas.
+Apoiar a documentação técnica e o aprendizado.
+Quando utilizar
+Utilize esta skill quando o estudante precisar:
+
+Analisar um código ou aplicação.
+Compreender uma vulnerabilidade identificada.
+Avaliar a gravidade de uma falha.
+Corrigir problemas de segurança.
+Realizar atividades em laboratórios autorizados.
+Documentar resultados para estudo ou portfólio.
+Como funciona
+A análise segue um fluxo organizado:
+
+Entendimento do cenário, objetivo e autorização.
+Identificação do código, aplicação ou ambiente.
+Análise das evidências disponíveis.
+Identificação e classificação das possíveis vulnerabilidades.
+Avaliação de impacto, probabilidade e severidade.
+Apresentação das recomendações de correção.
+Verificação das alterações.
+Documentação dos resultados.
+Referências utilizadas
+Quando pertinentes, a skill utiliza:
+
+OWASP: riscos de segurança em aplicações.
+CWE: classificação de fraquezas.
+CVSS: avaliação de severidade.
+MITRE ATT&CK: contextualização de técnicas adversárias.
+Limites e responsabilidade
+As orientações devem priorizar aplicações próprias, laboratórios e ambientes com autorização explícita.
+
+A skill tem finalidade educacional e defensiva. Não deve orientar ataques contra sistemas de terceiros.
+
+O agente deve informar suas limitações, diferenciar evidências de hipóteses e nunca afirmar que executou testes que não realizou.
+
+Arquivos relacionados
+SKILL.md: processo e comportamento da skill.
+../../agent/knowledge/security-basics.md: conceitos fundamentais de segurança.
+../../agent/persona.md: identidade e comportamento do mentor.
+../../AGENTS.md: instruções gerais e catálogo de skills.
 ## Sobre a implementação
 
 Esta especialização foi desenvolvida como uma extensão do projeto original DIO Agent, com o objetivo de explorar a utilização de agentes de IA e skills para apoiar o aprendizado prático em cibersegurança.
