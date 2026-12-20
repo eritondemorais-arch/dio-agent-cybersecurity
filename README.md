@@ -57,7 +57,7 @@ Os resultados apresentados neste projeto não representam uma auditoria completa
 
 ---
 
-Análise de Vulnerabilidades
+## 🛡️ Análise de Vulnerabilidades
 Esta skill especializa o DIO Agent como mentor de segurança de aplicações, ajudando estudantes a identificar, compreender, avaliar e corrigir vulnerabilidades em códigos e ambientes próprios ou autorizados.
 
 Objetivos
