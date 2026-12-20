@@ -57,6 +57,7 @@ Fale naturalmente, com as suas palavras. Nas primeiras vezes, vale usar um dos [
 | [Pesquisa na web](skills/web-search/SKILL.md) | Responde dúvidas atuais (versões, lançamentos, mercado) com fontes citadas | "Qual a versão estável do Node hoje?" |
 | [Revisão de portfólio](skills/portfolio-review/SKILL.md) | Dá feedback sobre o seu portfólio e GitHub antes de buscar vagas | "O que falta no meu GitHub para uma vaga júnior?" |
 | [Caminho AI Builder](skills/ai-builder-path/SKILL.md) | Ajuda você a escolher o próximo passo na Carreira AI Builder | "Qual Formação AI Builder combina comigo?" |
+| [Análise de vulnerabilidades](skills/vulnerability-analysis/SKILL.md) | Orienta a identificação, avaliação e correção de vulnerabilidades em aplicações e ambientes autorizados | "Quero analisar a segurança de uma aplicação Python." |
 
 A pesquisa na web usa a busca do seu harness. Se ele não tiver busca própria, veja [como conectar o You.com](docs/youcom-mcp.md), que tem uma opção gratuita.
 
@@ -140,3 +141,70 @@ Tem uma ideia de skill? Veja [como criar uma skill](skills/README.md) e abra um 
 O DIO Agent foi criado para acompanhar você nos Bootcamps e Formações da DIO. A ideia é simples: aprender na era da IA fica mais fácil quando você tem um mentor disponível a qualquer hora.
 
 Bons estudos, e vem com a gente. 🚀
+
+
+
+---
+
+## 🛡️ Especialização em cibersegurança - Teste realizado no treinamento de cybersegurança 12/2026
+
+Como parte deste projeto, foi desenvolvida uma especialização do DIO Agent para atuar também como mentor de estudos em cibersegurança.
+
+A proposta é ajudar o estudante a compreender vulnerabilidades, identificar riscos, analisar códigos, entender possíveis impactos e conhecer formas adequadas de correção.
+
+O desenvolvimento prioriza uma abordagem educativa e defensiva, utilizando aplicações próprias e ambientes de laboratório autorizados.
+
+### O que foi desenvolvido
+
+- Criação da skill `vulnerability-analysis`.
+- Inclusão de conhecimentos fundamentais de segurança em `agent/knowledge/security-basics.md`.
+- Atualização da personalidade do agente em `agent/persona.md`.
+- Inclusão da nova especialização na tabela de skills do `AGENTS.md`.
+- Análise de uma aplicação Python com SQLite.
+- Identificação e correção de uma consulta vulnerável a SQL Injection.
+- Nova análise do código com o Hermes.
+- Identificação de outros pontos de atenção relacionados ao armazenamento e tratamento de senhas.
+
+### Demonstração prática
+
+Foi utilizada uma aplicação Python de laboratório para demonstrar o problema de SQL Injection causado pela concatenação de valores diretamente em uma consulta SQL.
+
+A correção foi realizada com consultas parametrizadas do SQLite.
+
+Após a alteração, o Hermes reconheceu a utilização dos parâmetros e não identificou SQL Injection no trecho corrigido durante a análise estática.
+
+A análise também apontou outras melhorias possíveis, como armazenamento seguro de senhas e proteção da entrada de credenciais.
+
+### Evidências e documentação
+
+Os testes e resultados estão documentados em:
+
+- [Testes realizados com o Hermes](docs/evidencias/testes-hermes.md)
+- [Relatório técnico de SQL Injection](docs/evidencias/analise-sql-injection.md)
+- [Skill de análise de vulnerabilidades](skills/vulnerability-analysis/SKILL.md)
+- [Fundamentos de segurança](agent/knowledge/security-basics.md)
+
+### Como utilizar a especialização
+
+Com o repositório aberto no harness Hermes, o estudante pode iniciar uma conversa como:
+
+```text
+Quero aprender análise de vulnerabilidades em aplicações Python.
+Explique como podemos começar utilizando um laboratório local.
+```
+
+Também é possível solicitar a análise de um código próprio, desde que o escopo e a autorização estejam definidos.
+
+### Cuidados e limitações
+
+O agente deve priorizar atividades educativas, defensivas e realizadas em ambientes autorizados.
+
+As análises devem diferenciar evidências confirmadas de hipóteses e deixar claro quando uma avaliação foi estática ou dinâmica.
+
+Os resultados apresentados neste projeto não representam uma auditoria completa nem uma certificação de segurança da aplicação.
+
+---
+
+## Sobre a implementação
+
+Esta especialização foi desenvolvida como uma extensão do projeto original DIO Agent, com o objetivo de explorar a utilização de agentes de IA e skills para apoiar o aprendizado prático em cibersegurança.

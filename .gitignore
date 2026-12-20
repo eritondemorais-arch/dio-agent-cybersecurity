@@ -10,3 +10,24 @@ Thumbs.db
 # Logs e temporários
 *.log
 .tmp/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Ambientes e credenciais
+.env
+.env.*
+!.env.example
+
+# Bancos de dados e arquivos locais
+*.db
+*.sqlite
+*.sqlite3
+
+# Backups locais
+*.backup
+*.bak
